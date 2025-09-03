@@ -1,0 +1,17 @@
+{
+  "name": "proxy-1xbet-render",
+  "version": "1.0.0",
+  "description": "Backend proxy for 1xBet API (gzip handling + simple cache), ready for Render.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
